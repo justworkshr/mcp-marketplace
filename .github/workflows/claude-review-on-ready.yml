@@ -1,0 +1,17 @@
+name: Claude Review on Ready
+
+on:
+  pull_request:
+    types: [ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+  id-token: write
+  actions: read
+
+jobs:
+  review:
+    uses: justworkshr/.github/.github/workflows/claude-code-review.yml@main
+    secrets: inherit
