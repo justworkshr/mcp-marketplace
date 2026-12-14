@@ -1,0 +1,20 @@
+{
+  "name": "justworks",
+  "interface": {
+    "displayName": "Justworks"
+  },
+  "plugins": [
+    {
+      "name": "justworks",
+      "source": {
+        "source": "local",
+        "path": "./plugins/justworks"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "justworks",
+  "displayName": "Justworks",
+  "version": "0.1.0",
+  "description": "Connect Cursor to your Justworks account through the Justworks MCP server, with skills for Justworks workflows.",
+  "author": {
+    "name": "Justworks",
+    "email": "support@justworks.com"
+  },
+  "homepage": "https://www.justworks.com/",
+  "repository": "https://github.com/justworkshr/mcp-marketplace",
+  "keywords": [
+    "justworks",
+    "agent-skills",
+    "workflows",
+    "mcp",
+    "hr"
+  ],
+  "logo": "logo.svg",
+  "mcpServers": "./.mcp.json"
+}
