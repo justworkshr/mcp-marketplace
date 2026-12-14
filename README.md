@@ -132,15 +132,6 @@ codex mcp login justworks
 In other MCP clients, add a remote server with the same URL. Check your
 client's documentation for the configuration format.
 
-## Feedback
-
-To request a skill, report a bug, or ask a question about this repository,
-[open an issue](https://github.com/justworkshr/mcp-marketplace/issues). We
-don't accept pull requests from outside Justworks.
-
-For help with your Justworks account, contact
-[Justworks support](mailto:support@justworks.com).
-
 ## License
 
 Licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE)
