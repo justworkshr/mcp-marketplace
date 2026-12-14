@@ -2,8 +2,8 @@
 
 The [Justworks MCP server](https://mcp.justworks.com/) connects your AI agent
 to your Justworks account. This repository is the plugin marketplace for it:
-install the `justworks` plugin to get the MCP server set up in Codex, Claude
-Code, or Grok Build.
+install the `justworks` plugin to get the MCP server set up in Claude Code,
+Codex, or Grok Build.
 
 ## Justworks MCP server
 
@@ -64,17 +64,6 @@ Each skill has its own folder under
 
 Install the `justworks` plugin to get the MCP server and skills together.
 
-### Codex
-
-Add the Justworks marketplace and install the plugin from your terminal.
-
-```sh
-codex plugin marketplace add justworkshr/mcp-marketplace
-codex plugin add justworks@justworks
-```
-
-Start a new Codex session after installation.
-
 ### Claude Code
 
 Add the Justworks marketplace and install the plugin from your terminal.
@@ -87,6 +76,17 @@ claude plugin install justworks@justworks
 Start a new Claude Code session after installation. See the
 [Claude Code marketplace documentation](https://code.claude.com/docs/en/plugins/install#add-a-marketplace)
 for details.
+
+### Codex
+
+Add the Justworks marketplace and install the plugin from your terminal.
+
+```sh
+codex plugin marketplace add justworkshr/mcp-marketplace
+codex plugin add justworks@justworks
+```
+
+Start a new Codex session after installation.
 
 ### Grok Build
 
