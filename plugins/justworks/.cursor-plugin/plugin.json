@@ -1,8 +1,8 @@
 {
   "name": "justworks",
   "displayName": "Justworks",
-  "version": "0.1.0",
-  "description": "Connect Cursor to your Justworks account through the Justworks MCP server, with skills for Justworks workflows.",
+  "version": "0.1.1",
+  "description": "Connect Grok Build to your Justworks account through the Justworks MCP server, with skills for Justworks workflows.",
   "author": {
     "name": "Justworks",
     "email": "support@justworks.com"

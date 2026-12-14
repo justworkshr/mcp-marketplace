@@ -3,7 +3,7 @@
 The [Justworks MCP server](https://mcp.justworks.com/) connects your AI agent
 to your Justworks account. This repository is the plugin marketplace for it:
 install the `justworks` plugin to get the MCP server set up in Codex, Claude
-Code, or Cursor.
+Code, or Grok Build.
 
 ## Justworks MCP server
 
@@ -85,25 +85,25 @@ Start a new Claude Code session after installation. See the
 [Claude Code marketplace documentation](https://code.claude.com/docs/en/plugins/install#add-a-marketplace)
 for details.
 
-### Cursor
+### Grok Build
 
 On a Teams or Enterprise plan, import
 `https://github.com/justworkshr/mcp-marketplace` as a team marketplace from
 **Dashboard** → **Plugins & MCPs**. Once it’s available to your team, open
-**Customize** in Cursor and install **Justworks**.
+**Customize** in Grok Build and install **Justworks**.
 
-To install locally, clone this repository and link the plugin folder into
-Cursor’s local plugins directory, then restart Cursor.
+To install locally, clone this repository and copy the plugin folder into
+Grok Build’s local plugins directory, then restart Grok Build.
 
 ```sh
 git clone https://github.com/justworkshr/mcp-marketplace.git
 mkdir -p ~/.cursor/plugins/local
-ln -s "$PWD/mcp-marketplace/plugins/justworks" ~/.cursor/plugins/local/justworks
+cp -R mcp-marketplace/plugins/justworks ~/.cursor/plugins/local/justworks
 ```
 
 Open **Customize** to find the `hello` skill and the `justworks` MCP server.
-See the [Cursor plugin documentation](https://cursor.com/docs/plugins) for
-local import settings and team marketplace setup.
+See the [Grok Build plugin documentation](https://docs.grok.com/build/agents-window/plugins)
+for local import settings and team marketplace setup.
 
 ### npx skills
 

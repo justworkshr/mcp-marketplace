@@ -4,7 +4,7 @@
 
 ## Checklist
 
-- [ ] If anything under `plugins/justworks/` changed, `version` is bumped to the same value in all three plugin manifests (Claude Code, Codex, Cursor)
+- [ ] If anything under `plugins/justworks/` changed, `version` is bumped to the same value in all three plugin manifests (Claude Code, Codex, Grok Build)
 - [ ] If any skill was added or updated, its zip in `downloads/skills/` is rebuilt
 - [ ] No zip the website links to was renamed or deleted
 
