@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "justworks": {
+      "type": "http",
+      "url": "https://mcp.justworks.com/"
+    }
+  }
+}

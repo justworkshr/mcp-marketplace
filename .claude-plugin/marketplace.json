@@ -1,0 +1,19 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "justworks",
+  "description": "The official Justworks marketplace for the Justworks MCP server and the skills built on it.",
+  "owner": {
+    "name": "Justworks",
+    "email": "support@justworks.com",
+    "url": "https://www.justworks.com/"
+  },
+  "metadata": {
+    "description": "The official Justworks marketplace for the Justworks MCP server and the skills built on it."
+  },
+  "plugins": [
+    {
+      "name": "justworks",
+      "source": "./plugins/justworks"
+    }
+  ]
+}
