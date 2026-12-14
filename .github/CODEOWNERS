@@ -1,2 +1,3 @@
 * @justworkshr/partner-api
 .github/ @justworkshr/infra
+.github/pull_request_template.md @justworkshr/infra @justworkshr/partner-api
