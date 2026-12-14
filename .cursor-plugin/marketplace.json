@@ -8,7 +8,7 @@
     {
       "name": "justworks",
       "source": "./plugins/justworks",
-      "description": "Connect Cursor to your Justworks account through the Justworks MCP server, with skills for Justworks workflows."
+      "description": "Connect Grok Build to your Justworks account through the Justworks MCP server, with skills for Justworks workflows."
     }
   ]
 }
