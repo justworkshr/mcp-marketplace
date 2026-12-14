@@ -2,8 +2,8 @@
 
 The [Justworks MCP server](https://mcp.justworks.com/) connects your AI agent
 to your Justworks account. This repository is the plugin marketplace for it:
-install the `justworks` plugin to get the MCP server set up in Codex, Claude
-Code, or Grok Build.
+install the `justworks` plugin to get the MCP server set up in Claude Code,
+Codex, or Grok Build.
 
 ## Justworks MCP server
 
@@ -36,12 +36,15 @@ before you let your agent make it.
 ## Skills
 
 The plugin also bundles [Agent Skills](https://agentskills.io/): workflows
-that build on the MCP server. The bundled `hello` skill runs when you invoke
-it with `/hello`.
+that build on the MCP server. Skills run automatically when your request
+matches what they do, and you can also invoke one by name. In Claude Code,
+for example, run `/justworks:payroll-variance`.
 
 | **Skill** | **Useful for** |
 | --- | --- |
-| [`hello`](plugins/justworks/skills/hello/SKILL.md) | Getting a greeting and checking that your agent found the skill after installation. |
+| [`fully-loaded-cost`](plugins/justworks/skills/fully-loaded-cost/SKILL.md) | Finding what an employee, team, or the whole company really costs, including wages, employer taxes, Justworks fees, workers' comp, and the employer share of benefits. |
+| [`payroll-variance`](plugins/justworks/skills/payroll-variance/SKILL.md) | Finding out why a payroll looks higher or lower than usual, or scanning recent payrolls for anything unusual. |
+| [`time-off-request-triage`](plugins/justworks/skills/time-off-request-triage/SKILL.md) | Reviewing pending time-off requests against balances and team overlaps, and approving or declining the ones you choose. |
 
 ### Skill structure
 
@@ -61,17 +64,6 @@ Each skill has its own folder under
 
 Install the `justworks` plugin to get the MCP server and skills together.
 
-### Codex
-
-Add the Justworks marketplace and install the plugin from your terminal.
-
-```sh
-codex plugin marketplace add justworkshr/mcp-marketplace
-codex plugin add justworks@justworks
-```
-
-Start a new Codex session after installation.
-
 ### Claude Code
 
 Add the Justworks marketplace and install the plugin from your terminal.
@@ -84,6 +76,17 @@ claude plugin install justworks@justworks
 Start a new Claude Code session after installation. See the
 [Claude Code marketplace documentation](https://code.claude.com/docs/en/plugins/install#add-a-marketplace)
 for details.
+
+### Codex
+
+Add the Justworks marketplace and install the plugin from your terminal.
+
+```sh
+codex plugin marketplace add justworkshr/mcp-marketplace
+codex plugin add justworks@justworks
+```
+
+Start a new Codex session after installation.
 
 ### Grok Build
 
@@ -101,7 +104,7 @@ mkdir -p ~/.cursor/plugins/local
 cp -R mcp-marketplace/plugins/justworks ~/.cursor/plugins/local/justworks
 ```
 
-Open **Customize** to find the `hello` skill and the `justworks` MCP server.
+Open **Customize** to find the Justworks skills and the `justworks` MCP server.
 See the [Grok Build plugin documentation](https://docs.grok.com/build/agents-window/plugins)
 for local import settings and team marketplace setup.
 

@@ -1,0 +1,5 @@
+# macOS Finder metadata
+.DS_Store
+
+# Skill zips unpacked in place; only the .zip files are tracked
+downloads/skills/*/
