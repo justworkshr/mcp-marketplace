@@ -22,10 +22,10 @@ These tools come from the Justworks MCP server (`https://mcp.justworks.com`). Yo
 2. Call `list_time_off_requests` for today through 90 days ahead. It returns requests that overlap the range, so time off that started earlier but is still running is included.
 3. Call `list_members` to turn each `member_id` into a preferred first name.
 4. Call `list_time_off_policies` to turn each `policy_id` into a type (vacation, sick, other).
-5. Sort the requests into three groups:
+5. Sort the requests into four groups:
    - **Out today:** `status` is `approved` and today falls between `start_date` and `end_date`.
    - **Tomorrow:** approved and covers tomorrow, including people who are also out today.
-   - **Pending:** `status` is `requested`, any date. Count only.
+   - **Pending:** `status` is `requested`, any date. Small and medium show only the count; large and extra large also list each request's name and dates.
    - **Coming up:** approved requests starting within the next 14 days, after tomorrow.
    Ignore `denied` and cancelled requests.
 
