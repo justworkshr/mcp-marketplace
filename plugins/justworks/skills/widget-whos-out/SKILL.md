@@ -11,7 +11,7 @@ metadata:
 # Who's Out widget
 
 ## What the admin gets
-A medium Home Screen widget that answers, at a glance: who is out today, who is out tomorrow, and how many requests are waiting on me. Managers stop leaving requests unapproved and stop asking in Slack who is around.
+A Home Screen widget, in any size, that answers at a glance: who is out today, who is out tomorrow, and how many requests are waiting on me. Managers stop leaving requests unapproved and stop asking in Slack who is around.
 
 ## Tools
 
@@ -19,7 +19,7 @@ These tools come from the Justworks MCP server (`https://mcp.justworks.com`). Yo
 
 ## Data
 1. Use today's date in the admin's time zone.
-2. Call `list_time_off_requests` for today through 7 days ahead.
+2. Call `list_time_off_requests` for today through 90 days ahead. It returns requests that overlap the range, so time off that started earlier but is still running is included.
 3. Call `list_members` to turn each `member_id` into a preferred first name.
 4. Call `list_time_off_policies` to turn each `policy_id` into a type (vacation, sick, other).
 5. Sort the requests into three groups:
