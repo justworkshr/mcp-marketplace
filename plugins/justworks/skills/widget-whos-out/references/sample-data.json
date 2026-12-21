@@ -1,0 +1,736 @@
+{
+  "_meta": {
+    "company": "Lumen and Pine Coffee Co. (fictional)",
+    "as_of": "2026-12-17",
+    "viewer": "m01 (Maya Okafor, CEO, approves all requests)",
+    "amounts": "minutes, 480 = 1 day",
+    "source_shape": "Justworks pAPI v1"
+  },
+  "members": {
+    "items": [
+      {
+        "id": "m01",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1001",
+        "name": {
+          "given_name": "Maya",
+          "family_name": "Okafor",
+          "preferred_name": "Maya",
+          "full_preferred_name": "Maya Okafor"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "CEO",
+        "department": {
+          "id": "d_ops",
+          "name": "Operations"
+        },
+        "employment_start_date": "2023-03-13"
+      },
+      {
+        "id": "m02",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1002",
+        "name": {
+          "given_name": "Daniel",
+          "family_name": "Reyes",
+          "preferred_name": "Daniel",
+          "full_preferred_name": "Daniel Reyes"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Head of Engineering",
+        "department": {
+          "id": "d_eng",
+          "name": "Engineering"
+        },
+        "employment_start_date": "2021-02-27",
+        "manager": {
+          "id": "m01",
+          "full_preferred_name": "Maya Okafor"
+        }
+      },
+      {
+        "id": "m03",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1003",
+        "name": {
+          "given_name": "Priya",
+          "family_name": "Nair",
+          "preferred_name": "Priya",
+          "full_preferred_name": "Priya Nair"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Senior Engineer",
+        "department": {
+          "id": "d_eng",
+          "name": "Engineering"
+        },
+        "employment_start_date": "2025-02-12",
+        "manager": {
+          "id": "m02",
+          "full_preferred_name": "Daniel Reyes"
+        }
+      },
+      {
+        "id": "m04",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1004",
+        "name": {
+          "given_name": "Tom",
+          "family_name": "Fischer",
+          "preferred_name": "Tom",
+          "full_preferred_name": "Tom Fischer"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Engineer",
+        "department": {
+          "id": "d_eng",
+          "name": "Engineering"
+        },
+        "employment_start_date": "2025-01-17",
+        "manager": {
+          "id": "m02",
+          "full_preferred_name": "Daniel Reyes"
+        }
+      },
+      {
+        "id": "m05",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1005",
+        "name": {
+          "given_name": "Lena",
+          "family_name": "Park",
+          "preferred_name": "Lena",
+          "full_preferred_name": "Lena Park"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Engineer",
+        "department": {
+          "id": "d_eng",
+          "name": "Engineering"
+        },
+        "employment_start_date": "2022-01-03",
+        "manager": {
+          "id": "m02",
+          "full_preferred_name": "Daniel Reyes"
+        }
+      },
+      {
+        "id": "m06",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1006",
+        "name": {
+          "given_name": "Marcus",
+          "family_name": "Bell",
+          "preferred_name": "Marcus",
+          "full_preferred_name": "Marcus Bell"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Engineer",
+        "department": {
+          "id": "d_eng",
+          "name": "Engineering"
+        },
+        "employment_start_date": "2024-07-03",
+        "manager": {
+          "id": "m02",
+          "full_preferred_name": "Daniel Reyes"
+        }
+      },
+      {
+        "id": "m07",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1007",
+        "name": {
+          "given_name": "Sofia",
+          "family_name": "Alvarez",
+          "preferred_name": "Sofia",
+          "full_preferred_name": "Sofia Alvarez"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Product Designer",
+        "department": {
+          "id": "d_eng",
+          "name": "Engineering"
+        },
+        "employment_start_date": "2022-02-18",
+        "manager": {
+          "id": "m02",
+          "full_preferred_name": "Daniel Reyes"
+        }
+      },
+      {
+        "id": "m08",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1008",
+        "name": {
+          "given_name": "Jordan",
+          "family_name": "Kim",
+          "preferred_name": "Jordan",
+          "full_preferred_name": "Jordan Kim"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Head of Sales",
+        "department": {
+          "id": "d_sales",
+          "name": "Sales"
+        },
+        "employment_start_date": "2024-01-27",
+        "manager": {
+          "id": "m01",
+          "full_preferred_name": "Maya Okafor"
+        }
+      },
+      {
+        "id": "m09",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1009",
+        "name": {
+          "given_name": "Aisha",
+          "family_name": "Rahman",
+          "preferred_name": "Aisha",
+          "full_preferred_name": "Aisha Rahman"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Account Executive",
+        "department": {
+          "id": "d_sales",
+          "name": "Sales"
+        },
+        "employment_start_date": "2025-02-08",
+        "manager": {
+          "id": "m08",
+          "full_preferred_name": "Jordan Kim"
+        }
+      },
+      {
+        "id": "m10",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1010",
+        "name": {
+          "given_name": "Ben",
+          "family_name": "Carter",
+          "preferred_name": "Ben",
+          "full_preferred_name": "Ben Carter"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Account Executive",
+        "department": {
+          "id": "d_sales",
+          "name": "Sales"
+        },
+        "employment_start_date": "2025-01-19",
+        "manager": {
+          "id": "m08",
+          "full_preferred_name": "Jordan Kim"
+        }
+      },
+      {
+        "id": "m11",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1011",
+        "name": {
+          "given_name": "Grace",
+          "family_name": "Liu",
+          "preferred_name": "Grace",
+          "full_preferred_name": "Grace Liu"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "SDR",
+        "department": {
+          "id": "d_sales",
+          "name": "Sales"
+        },
+        "employment_start_date": "2025-07-02",
+        "manager": {
+          "id": "m08",
+          "full_preferred_name": "Jordan Kim"
+        }
+      },
+      {
+        "id": "m12",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1012",
+        "name": {
+          "given_name": "Omar",
+          "family_name": "Haddad",
+          "preferred_name": "Omar",
+          "full_preferred_name": "Omar Haddad"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "SDR",
+        "department": {
+          "id": "d_sales",
+          "name": "Sales"
+        },
+        "employment_start_date": "2022-01-18",
+        "manager": {
+          "id": "m08",
+          "full_preferred_name": "Jordan Kim"
+        }
+      },
+      {
+        "id": "m13",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1013",
+        "name": {
+          "given_name": "Chloe",
+          "family_name": "Martin",
+          "preferred_name": "Chloe",
+          "full_preferred_name": "Chloe Martin"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "CX Lead",
+        "department": {
+          "id": "d_cx",
+          "name": "Customer Experience"
+        },
+        "employment_start_date": "2022-05-14",
+        "manager": {
+          "id": "m01",
+          "full_preferred_name": "Maya Okafor"
+        }
+      },
+      {
+        "id": "m14",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1014",
+        "name": {
+          "given_name": "Diego",
+          "family_name": "Santos",
+          "preferred_name": "Diego",
+          "full_preferred_name": "Diego Santos"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "CX Specialist",
+        "department": {
+          "id": "d_cx",
+          "name": "Customer Experience"
+        },
+        "employment_start_date": "2022-09-04",
+        "manager": {
+          "id": "m13",
+          "full_preferred_name": "Chloe Martin"
+        }
+      },
+      {
+        "id": "m15",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1015",
+        "name": {
+          "given_name": "Hannah",
+          "family_name": "Weiss",
+          "preferred_name": "Hannah",
+          "full_preferred_name": "Hannah Weiss"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "CX Specialist",
+        "department": {
+          "id": "d_cx",
+          "name": "Customer Experience"
+        },
+        "employment_start_date": "2025-05-18",
+        "manager": {
+          "id": "m13",
+          "full_preferred_name": "Chloe Martin"
+        }
+      },
+      {
+        "id": "m16",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1016",
+        "name": {
+          "given_name": "Kofi",
+          "family_name": "Mensah",
+          "preferred_name": "Kofi",
+          "full_preferred_name": "Kofi Mensah"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "CX Specialist",
+        "department": {
+          "id": "d_cx",
+          "name": "Customer Experience"
+        },
+        "employment_start_date": "2022-02-19",
+        "manager": {
+          "id": "m13",
+          "full_preferred_name": "Chloe Martin"
+        }
+      },
+      {
+        "id": "m17",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1017",
+        "name": {
+          "given_name": "Nina",
+          "family_name": "Petrova",
+          "preferred_name": "Nina",
+          "full_preferred_name": "Nina Petrova"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Controller",
+        "department": {
+          "id": "d_fin",
+          "name": "Finance"
+        },
+        "employment_start_date": "2025-11-07",
+        "manager": {
+          "id": "m01",
+          "full_preferred_name": "Maya Okafor"
+        }
+      },
+      {
+        "id": "m18",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1018",
+        "name": {
+          "given_name": "Sam",
+          "family_name": "Taylor",
+          "preferred_name": "Sam",
+          "full_preferred_name": "Sam Taylor"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Ops Manager",
+        "department": {
+          "id": "d_ops",
+          "name": "Operations"
+        },
+        "employment_start_date": "2023-02-18",
+        "manager": {
+          "id": "m01",
+          "full_preferred_name": "Maya Okafor"
+        }
+      },
+      {
+        "id": "m19",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1019",
+        "name": {
+          "given_name": "Rachel",
+          "family_name": "Green",
+          "preferred_name": "Rachel",
+          "full_preferred_name": "Rachel Green"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Office Coordinator",
+        "department": {
+          "id": "d_ops",
+          "name": "Operations"
+        },
+        "employment_start_date": "2021-10-02",
+        "manager": {
+          "id": "m18",
+          "full_preferred_name": "Sam Taylor"
+        }
+      },
+      {
+        "id": "m20",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1020",
+        "name": {
+          "given_name": "Leo",
+          "family_name": "Moreau",
+          "preferred_name": "Leo",
+          "full_preferred_name": "Leo Moreau"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Recruiter",
+        "department": {
+          "id": "d_ops",
+          "name": "Operations"
+        },
+        "employment_start_date": "2025-04-16",
+        "manager": {
+          "id": "m18",
+          "full_preferred_name": "Sam Taylor"
+        }
+      },
+      {
+        "id": "m21",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1021",
+        "name": {
+          "given_name": "Isabel",
+          "family_name": "Cruz",
+          "preferred_name": "Isabel",
+          "full_preferred_name": "Isabel Cruz"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Engineer",
+        "department": {
+          "id": "d_eng",
+          "name": "Engineering"
+        },
+        "employment_start_date": "2025-07-25",
+        "manager": {
+          "id": "m02",
+          "full_preferred_name": "Daniel Reyes"
+        }
+      },
+      {
+        "id": "m22",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1022",
+        "name": {
+          "given_name": "Ethan",
+          "family_name": "Brooks",
+          "preferred_name": "Ethan",
+          "full_preferred_name": "Ethan Brooks"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Account Executive",
+        "department": {
+          "id": "d_sales",
+          "name": "Sales"
+        },
+        "employment_start_date": "2023-08-19",
+        "manager": {
+          "id": "m08",
+          "full_preferred_name": "Jordan Kim"
+        }
+      },
+      {
+        "id": "m23",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1023",
+        "name": {
+          "given_name": "Zoe",
+          "family_name": "Adler",
+          "preferred_name": "Zoe",
+          "full_preferred_name": "Zoe Adler"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "CX Specialist",
+        "department": {
+          "id": "d_cx",
+          "name": "Customer Experience"
+        },
+        "employment_start_date": "2026-12-01",
+        "manager": {
+          "id": "m13",
+          "full_preferred_name": "Chloe Martin"
+        }
+      },
+      {
+        "id": "m24",
+        "company_id": "co_lumenpine_01",
+        "work_id": "LP-1024",
+        "name": {
+          "given_name": "Victor",
+          "family_name": "Huang",
+          "preferred_name": "Victor",
+          "full_preferred_name": "Victor Huang"
+        },
+        "active": true,
+        "type": "employee",
+        "job_title": "Data Analyst",
+        "department": {
+          "id": "d_fin",
+          "name": "Finance"
+        },
+        "employment_start_date": "2026-12-01",
+        "manager": {
+          "id": "m17",
+          "full_preferred_name": "Nina Petrova"
+        }
+      }
+    ],
+    "next_cursor": null
+  },
+  "time_off_policies": {
+    "items": [
+      {
+        "id": "pol_vac",
+        "name": "Vacation",
+        "status": "active",
+        "type": "vacation",
+        "effective_date": "2024-01-01"
+      },
+      {
+        "id": "pol_sick",
+        "name": "Sick",
+        "status": "active",
+        "type": "sick",
+        "effective_date": "2024-01-01"
+      },
+      {
+        "id": "pol_hol",
+        "name": "Floating Holiday",
+        "status": "active",
+        "type": "other",
+        "effective_date": "2024-01-01"
+      }
+    ],
+    "next_cursor": null
+  },
+  "time_off_requests": {
+    "items": [
+      {
+        "id": "to_01",
+        "member_id": "m03",
+        "policy_id": "pol_vac",
+        "status": "approved",
+        "unit_type": "minutes",
+        "amount": 2400,
+        "start_date": "2026-12-14",
+        "end_date": "2026-12-18",
+        "notes": "Family trip",
+        "created_at": "2026-11-20T15:02:11Z",
+        "updated_at": "2026-11-20T15:02:11Z"
+      },
+      {
+        "id": "to_02",
+        "member_id": "m14",
+        "policy_id": "pol_sick",
+        "status": "approved",
+        "unit_type": "minutes",
+        "amount": 480,
+        "start_date": "2026-12-17",
+        "end_date": "2026-12-17",
+        "notes": "",
+        "created_at": "2026-12-17T12:41:00Z",
+        "updated_at": "2026-12-17T12:41:00Z"
+      },
+      {
+        "id": "to_03",
+        "member_id": "m10",
+        "policy_id": "pol_vac",
+        "status": "approved",
+        "unit_type": "minutes",
+        "amount": 1440,
+        "start_date": "2026-12-16",
+        "end_date": "2026-12-18",
+        "notes": "",
+        "created_at": "2026-12-01T18:22:40Z",
+        "updated_at": "2026-12-01T18:22:40Z"
+      },
+      {
+        "id": "to_04",
+        "member_id": "m19",
+        "policy_id": "pol_hol",
+        "status": "approved",
+        "unit_type": "minutes",
+        "amount": 480,
+        "start_date": "2026-12-18",
+        "end_date": "2026-12-18",
+        "notes": "",
+        "created_at": "2026-12-08T14:10:05Z",
+        "updated_at": "2026-12-08T14:10:05Z"
+      },
+      {
+        "id": "to_05",
+        "member_id": "m05",
+        "policy_id": "pol_vac",
+        "status": "approved",
+        "unit_type": "minutes",
+        "amount": 3360,
+        "start_date": "2026-12-21",
+        "end_date": "2026-12-31",
+        "notes": "Holidays in Seoul",
+        "created_at": "2026-11-02T16:45:00Z",
+        "updated_at": "2026-11-02T16:45:00Z"
+      },
+      {
+        "id": "to_06",
+        "member_id": "m09",
+        "policy_id": "pol_vac",
+        "status": "approved",
+        "unit_type": "minutes",
+        "amount": 2880,
+        "start_date": "2026-12-23",
+        "end_date": "2026-12-31",
+        "notes": "",
+        "created_at": "2026-11-15T13:30:00Z",
+        "updated_at": "2026-11-15T13:30:00Z"
+      },
+      {
+        "id": "to_07",
+        "member_id": "m17",
+        "policy_id": "pol_vac",
+        "status": "approved",
+        "unit_type": "minutes",
+        "amount": 1920,
+        "start_date": "2026-12-28",
+        "end_date": "2026-12-31",
+        "notes": "",
+        "created_at": "2026-11-28T20:05:00Z",
+        "updated_at": "2026-11-28T20:05:00Z"
+      },
+      {
+        "id": "to_08",
+        "member_id": "m15",
+        "policy_id": "pol_vac",
+        "status": "requested",
+        "unit_type": "minutes",
+        "amount": 1440,
+        "start_date": "2026-12-22",
+        "end_date": "2026-12-24",
+        "notes": "Visiting parents",
+        "created_at": "2026-12-15T09:12:33Z",
+        "updated_at": "2026-12-15T09:12:33Z"
+      },
+      {
+        "id": "to_09",
+        "member_id": "m11",
+        "policy_id": "pol_vac",
+        "status": "requested",
+        "unit_type": "minutes",
+        "amount": 1920,
+        "start_date": "2026-12-28",
+        "end_date": "2026-12-31",
+        "notes": "",
+        "created_at": "2026-12-16T21:48:02Z",
+        "updated_at": "2026-12-16T21:48:02Z"
+      },
+      {
+        "id": "to_10",
+        "member_id": "m06",
+        "policy_id": "pol_hol",
+        "status": "requested",
+        "unit_type": "minutes",
+        "amount": 480,
+        "start_date": "2026-12-24",
+        "end_date": "2026-12-24",
+        "notes": "",
+        "created_at": "2026-12-17T10:03:19Z",
+        "updated_at": "2026-12-17T10:03:19Z"
+      },
+      {
+        "id": "to_11",
+        "member_id": "m20",
+        "policy_id": "pol_vac",
+        "status": "denied",
+        "unit_type": "minutes",
+        "amount": 1440,
+        "start_date": "2026-12-21",
+        "end_date": "2026-12-23",
+        "notes": "",
+        "created_at": "2026-12-09T11:00:00Z",
+        "updated_at": "2026-12-09T11:00:00Z"
+      }
+    ],
+    "next_cursor": null
+  }
+}
