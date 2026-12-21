@@ -1,6 +1,6 @@
 {
   "name": "justworks",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Connect Claude Code to your Justworks account through the Justworks MCP server, with skills for Justworks workflows.",
   "author": {
     "name": "Justworks",

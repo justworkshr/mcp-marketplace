@@ -45,6 +45,7 @@ for example, run `/justworks:payroll-variance`.
 | [`fully-loaded-cost`](plugins/justworks/skills/fully-loaded-cost/SKILL.md) | Finding what an employee, team, or the whole company really costs, including wages, employer taxes, Justworks fees, workers' comp, and the employer share of benefits. |
 | [`payroll-variance`](plugins/justworks/skills/payroll-variance/SKILL.md) | Finding out why a payroll looks higher or lower than usual, or scanning recent payrolls for anything unusual. |
 | [`time-off-request-triage`](plugins/justworks/skills/time-off-request-triage/SKILL.md) | Reviewing pending time-off requests against balances and team overlaps, and approving or declining the ones you choose. |
+| [`widget-whos-out`](plugins/justworks/skills/widget-whos-out/SKILL.md) | Building a "Who's Out" phone Home Screen widget showing who's out today and tomorrow, and how many time-off requests are waiting for approval. |
 
 ### Skill structure
 
